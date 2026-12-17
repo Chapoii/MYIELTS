@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>MyIELTS · 雅思 6.5 个人备考</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/icons.js" defer></script>
+  <script src="assets/bank.js" defer></script>
+  <script src="assets/course.js" defer></script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/training.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="container bar">
+      <a class="brand" href="#home"><img src="assets/favicon.svg" alt="">MyIELTS</a>
+      <nav aria-label="主导航">
+        <a href="#home">学习首页</a>
+        <a href="#plan">备考计划</a>
+        <a href="#practice">专项练习</a>
+        <a href="#review">错题本</a>
+        <a href="#history">学习记录</a>
+      </nav>
+      <div class="tools">
+        <button class="icon-button" data-action="settings" title="备考设置" aria-label="备考设置"></button>
+        <span class="divider"></span>
+        <button class="profile" aria-expanded="false" aria-label="个人菜单" data-action="profile">
+          <img src="assets/cat.svg" alt="">
+          <span id="down"></span>
+        </button>
+        <div class="menu panel" hidden id="profileMenu">
+          <b id="username"></b>
+          <button data-action="settings">个人与备考设置</button>
+          <button data-action="score">记录模考分数</button>
+          <a href="#history">查看学习记录</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container" id="app"></main>
+  <dialog id="popup" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>请启用 JavaScript 后打开个人备考计划。</noscript>
+</body>
+</html>
